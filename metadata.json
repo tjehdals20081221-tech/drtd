@@ -1,0 +1,6 @@
+{
+  "name": "3D Gun Game",
+  "description": "An immersive, action-packed 3D First-Person Shooter game built with React, Three.js, and Tailwind CSS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
